@@ -1,0 +1,14 @@
+body{
+  margin:0 auto;
+  width: 1080px;
+  border:1px solid cyan;
+}
+
+#secId{
+  background-color: blanchedalmond;
+}
+
+#secId:h2{
+  font-family: sans-serif;
+  color: darkgrey;
+}
